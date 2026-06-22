@@ -1,0 +1,12 @@
+[submodule "HelmMagControl"]
+	path = HelmMagControl
+	url = https://github.com/ebalvis/HelmMagControl.git
+[submodule "HelmCalib"]
+	path = HelmCalib
+	url = https://github.com/ebalvis/HelmCalib.git
+[submodule "SensorCastFMX"]
+	path = SensorCastFMX
+	url = https://github.com/ebalvis/SensorCastFMX.git
+[submodule "python-client"]
+	path = python-client
+	url = https://github.com/ebalvis/python-client-for-helmholtz-rig.git
